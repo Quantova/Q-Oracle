@@ -130,7 +130,9 @@ fn check_header(
 fn trusting_reach(cfg: &ChainConfig, trusted_total: u128) -> impl Fn(u128) -> bool {
     let numerator = cfg.overlap_numerator as u128;
     let denominator = cfg.overlap_denominator as u128;
-    move |power: u128| numerator > 0 && power * denominator > trusted_total * numerator
+    move |power: u128| {
+        numerator > 0 && power.saturating_mul(denominator) > trusted_total.saturating_mul(numerator)
+    }
 }
 
 pub fn check_trusting_claim(

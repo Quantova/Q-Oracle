@@ -721,26 +721,34 @@ fn handle_connection(
                 return write_error(&mut stream, code, error, &message);
             }
         };
-        return match crate::boot::submit_release(gate, proof) {
-            Ok(()) => {
+        return match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+            crate::boot::submit_release(gate, proof)
+        })) {
+            Ok(Ok(())) => {
                 let body = object(vec![("accepted", Json::Bool(true))]).render();
                 write_response(&mut stream, 202, &body)
             }
-            Err(crate::boot::ReleaseRefusal::AlreadyHeld) => {
+            Ok(Err(crate::boot::ReleaseRefusal::AlreadyHeld)) => {
                 let body = object(vec![("accepted", Json::Bool(true))]).render();
                 write_response(&mut stream, 200, &body)
             }
-            Err(crate::boot::ReleaseRefusal::Unmatched) => write_error(
+            Ok(Err(crate::boot::ReleaseRefusal::Unmatched)) => write_error(
                 &mut stream,
                 409,
                 "unmatched",
                 "the proof pays no pending exit",
             ),
-            Err(crate::boot::ReleaseRefusal::Unproven) => write_error(
+            Ok(Err(crate::boot::ReleaseRefusal::Unproven)) => write_error(
                 &mut stream,
                 400,
                 "unproven",
                 "the proof does not show a payout buried under the pinned checkpoint",
+            ),
+            Err(_) => write_error(
+                &mut stream,
+                500,
+                "internal_error",
+                "the request handler failed",
             ),
         };
     }
