@@ -24,7 +24,7 @@ pub const START_HEIGHT_ENV: &str = "Q_ORACLE_EXITS_START_HEIGHT";
 pub const BEACON_SEED_ENV: &str = "Q_ORACLE_EXITS_BEACON_SEED";
 pub const GENESIS_HASH_ENV: &str = "Q_ORACLE_EXITS_GENESIS_HASH";
 
-pub const MAINNET_CHAIN_ID: u64 = 5_296_651_311_193_914_109;
+pub const MAINNET_CHAIN_ID: u64 = 5_883_346_241_245_976_574;
 
 pub fn mainnet_configured() -> bool {
     std::env::var(CHAIN_ID_ENV)
@@ -476,7 +476,7 @@ mod tests {
         }
     }
 
-    const MAINNET_CHAIN_ID: u64 = 5_296_651_311_193_914_109;
+    const MAINNET_CHAIN_ID: u64 = 5_883_346_241_245_976_574;
     const BRIDGE_DEST_CHAIN: u32 = 9000;
 
     fn full_env() -> MapEnv {
