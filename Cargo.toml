@@ -29,20 +29,20 @@ license = "Apache-2.0 OR MIT"
 rust-version = "1.89"
 
 [workspace.dependencies]
-qtv-crypto = { git = "https://github.com/Quantova/Q-Crypto.git", rev = "38f41dede65ed1918e89402c61b711defe16ae26" }
+qtv-crypto = { git = "https://github.com/Quantova/Q-Crypto.git", rev = "fa3dbad6e27dadba952df9291b98e30c51f99ca9" }
 qlc-bitcoin = { path = "crates/qlc-bitcoin" }
 qlc-ethereum = { path = "crates/qlc-ethereum" }
 qlc-cosmos = { path = "crates/qlc-cosmos" }
-qtv-stark = { git = "https://github.com/Quantova/q-prover.git", rev = "c8a88e7a95b598ceefc2a57e934ba7e0e67adfbc" }
-qlc-core = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "8163a6d695e7e00eb190cea91007488600a2f437" }
-qlc-stark = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "8163a6d695e7e00eb190cea91007488600a2f437" }
-qlc-registry = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "8163a6d695e7e00eb190cea91007488600a2f437" }
-qlc-airlock = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "8163a6d695e7e00eb190cea91007488600a2f437" }
-qtv-block = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "19f2e8d5cde914ef618c5ddb564dc7dae79473ea" }
-qtv-codec = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "19f2e8d5cde914ef618c5ddb564dc7dae79473ea" }
-qtv-state = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "19f2e8d5cde914ef618c5ddb564dc7dae79473ea" }
-qtv-attest = { git = "https://github.com/Quantova/QRC-CONSENSUS.git", rev = "fb9297cde5e447226bc590af47eeb9340d554ca1" }
-qtv-sampler = { git = "https://github.com/Quantova/QRC-CONSENSUS.git", rev = "fb9297cde5e447226bc590af47eeb9340d554ca1" }
+qtv-stark = { git = "https://github.com/Quantova/q-prover.git", rev = "d57f66a934bc97109c41a51018501bfd3c676953" }
+qlc-core = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "0412278efe1fe3f1fcc09804a4f7210bae8a12e1" }
+qlc-stark = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "0412278efe1fe3f1fcc09804a4f7210bae8a12e1" }
+qlc-registry = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "0412278efe1fe3f1fcc09804a4f7210bae8a12e1" }
+qlc-airlock = { git = "https://github.com/Quantova/Q-Lightclient.git", rev = "0412278efe1fe3f1fcc09804a4f7210bae8a12e1" }
+qtv-block = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "dc33ddf6567bc7eb43f33ce5874f755483de552e" }
+qtv-codec = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "dc33ddf6567bc7eb43f33ce5874f755483de552e" }
+qtv-state = { git = "https://github.com/Quantova/Quantova-Chain.git", rev = "dc33ddf6567bc7eb43f33ce5874f755483de552e" }
+qtv-attest = { git = "https://github.com/Quantova/QRC-CONSENSUS.git", rev = "a8c769a77063524e612b02a312f935ac5d36db64" }
+qtv-sampler = { git = "https://github.com/Quantova/QRC-CONSENSUS.git", rev = "a8c769a77063524e612b02a312f935ac5d36db64" }
 q-codec = { path = "crates/q-codec" }
 q-airlock = { path = "crates/q-airlock" }
 q-attestor = { path = "crates/q-attestor" }

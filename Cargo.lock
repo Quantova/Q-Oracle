@@ -211,7 +211,7 @@ dependencies = [
 [[package]]
 name = "q-vrf"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=fb9297cde5e447226bc590af47eeb9340d554ca1#fb9297cde5e447226bc590af47eeb9340d554ca1"
+source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=a8c769a77063524e612b02a312f935ac5d36db64#a8c769a77063524e612b02a312f935ac5d36db64"
 dependencies = [
  "qtv-crypto",
 ]
@@ -229,7 +229,7 @@ dependencies = [
 [[package]]
 name = "qlc-airlock"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=8163a6d695e7e00eb190cea91007488600a2f437#8163a6d695e7e00eb190cea91007488600a2f437"
+source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=0412278efe1fe3f1fcc09804a4f7210bae8a12e1#0412278efe1fe3f1fcc09804a4f7210bae8a12e1"
 dependencies = [
  "qlc-core",
  "qlc-registry",
@@ -243,7 +243,7 @@ version = "0.1.0"
 [[package]]
 name = "qlc-core"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=8163a6d695e7e00eb190cea91007488600a2f437#8163a6d695e7e00eb190cea91007488600a2f437"
+source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=0412278efe1fe3f1fcc09804a4f7210bae8a12e1#0412278efe1fe3f1fcc09804a4f7210bae8a12e1"
 
 [[package]]
 name = "qlc-cosmos"
@@ -266,7 +266,7 @@ dependencies = [
 [[package]]
 name = "qlc-registry"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=8163a6d695e7e00eb190cea91007488600a2f437#8163a6d695e7e00eb190cea91007488600a2f437"
+source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=0412278efe1fe3f1fcc09804a4f7210bae8a12e1#0412278efe1fe3f1fcc09804a4f7210bae8a12e1"
 dependencies = [
  "qlc-core",
 ]
@@ -274,12 +274,12 @@ dependencies = [
 [[package]]
 name = "qlc-stark"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=8163a6d695e7e00eb190cea91007488600a2f437#8163a6d695e7e00eb190cea91007488600a2f437"
+source = "git+https://github.com/Quantova/Q-Lightclient.git?rev=0412278efe1fe3f1fcc09804a4f7210bae8a12e1#0412278efe1fe3f1fcc09804a4f7210bae8a12e1"
 
 [[package]]
 name = "qtv-account"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 dependencies = [
  "qtv-crypto",
  "qtv-idfmt",
@@ -289,7 +289,7 @@ dependencies = [
 [[package]]
 name = "qtv-attest"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=fb9297cde5e447226bc590af47eeb9340d554ca1#fb9297cde5e447226bc590af47eeb9340d554ca1"
+source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=a8c769a77063524e612b02a312f935ac5d36db64#a8c769a77063524e612b02a312f935ac5d36db64"
 dependencies = [
  "qtv-bft",
  "qtv-crypto",
@@ -299,7 +299,7 @@ dependencies = [
 [[package]]
 name = "qtv-bft"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=fb9297cde5e447226bc590af47eeb9340d554ca1#fb9297cde5e447226bc590af47eeb9340d554ca1"
+source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=a8c769a77063524e612b02a312f935ac5d36db64#a8c769a77063524e612b02a312f935ac5d36db64"
 dependencies = [
  "qtv-crypto",
 ]
@@ -307,7 +307,7 @@ dependencies = [
 [[package]]
 name = "qtv-block"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 dependencies = [
  "qtv-codec",
  "qtv-crypto",
@@ -318,22 +318,22 @@ dependencies = [
 [[package]]
 name = "qtv-codec"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 
 [[package]]
 name = "qtv-crypto"
-version = "0.6.0"
-source = "git+https://github.com/Quantova/Q-Crypto.git?rev=38f41dede65ed1918e89402c61b711defe16ae26#38f41dede65ed1918e89402c61b711defe16ae26"
+version = "0.6.5"
+source = "git+https://github.com/Quantova/Q-Crypto.git?rev=fa3dbad6e27dadba952df9291b98e30c51f99ca9#fa3dbad6e27dadba952df9291b98e30c51f99ca9"
 
 [[package]]
 name = "qtv-idfmt"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 
 [[package]]
 name = "qtv-sampler"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=fb9297cde5e447226bc590af47eeb9340d554ca1#fb9297cde5e447226bc590af47eeb9340d554ca1"
+source = "git+https://github.com/Quantova/QRC-CONSENSUS.git?rev=a8c769a77063524e612b02a312f935ac5d36db64#a8c769a77063524e612b02a312f935ac5d36db64"
 dependencies = [
  "q-vrf",
  "qtv-crypto",
@@ -342,7 +342,7 @@ dependencies = [
 [[package]]
 name = "qtv-stark"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/q-prover.git?rev=c8a88e7a95b598ceefc2a57e934ba7e0e67adfbc#c8a88e7a95b598ceefc2a57e934ba7e0e67adfbc"
+source = "git+https://github.com/Quantova/q-prover.git?rev=d57f66a934bc97109c41a51018501bfd3c676953#d57f66a934bc97109c41a51018501bfd3c676953"
 dependencies = [
  "qtv-crypto",
 ]
@@ -350,7 +350,7 @@ dependencies = [
 [[package]]
 name = "qtv-state"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 dependencies = [
  "qtv-codec",
  "qtv-crypto",
@@ -359,7 +359,7 @@ dependencies = [
 [[package]]
 name = "qtv-tx"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 dependencies = [
  "qtv-account",
  "qtv-codec",
@@ -370,7 +370,7 @@ dependencies = [
 [[package]]
 name = "qtv-wipe"
 version = "0.1.0"
-source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=19f2e8d5cde914ef618c5ddb564dc7dae79473ea#19f2e8d5cde914ef618c5ddb564dc7dae79473ea"
+source = "git+https://github.com/Quantova/Quantova-Chain.git?rev=dc33ddf6567bc7eb43f33ce5874f755483de552e#dc33ddf6567bc7eb43f33ce5874f755483de552e"
 
 [[package]]
 name = "quote"
