@@ -675,6 +675,8 @@ fn handle_connection(
         let body = object(vec![
             ("status", Json::str("ok")),
             ("revision", Json::Int(revision)),
+            ("commit", Json::str(env!("Q_ORACLE_GIT_COMMIT"))),
+            ("build", Json::str(env!("Q_ORACLE_GIT_TAG"))),
         ])
         .render();
         return write_response(&mut stream, 200, &body);
